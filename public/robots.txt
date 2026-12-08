@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://village-veterinary-hospital-kilkenny.pages.dev/sitemap.xml

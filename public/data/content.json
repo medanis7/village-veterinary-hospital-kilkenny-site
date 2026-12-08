@@ -1,129 +1,270 @@
 {
   "meta": {
-    "title": "Village Veterinary Hospital Kilkenny | Trusted Pet Care & 24/7 Emergency",
-    "description": "Quality and compassionate veterinary care in Kilkenny. Routine consultations, EU pet passports, advanced diagnostics, and 24/7 emergency care on Kells Road.",
-    "clientName": "Village Veterinary Hospital Kilkenny",
-    "city": "Kilkenny, Ireland",
-    "address": "Cashel House, Kells Rd, Cashel, Kilkenny, R95 PY72, Ireland",
+    "title": "Village Veterinary Hospital Kilkenny | Caring for Animals Since 1983",
+    "description": "Village Veterinary Hospital, Kells Road, Kilkenny. Appointments, preventive care, surgery, X-ray, dental, microchipping, EU pet passports and 24/7 out-of-hours emergency care. Call 056 776 2674.",
+    "canonical": "https://village-veterinary-hospital-kilkenny.pages.dev/",
+    "keywords": "vet Kilkenny, veterinary hospital Kilkenny, pet passport Kilkenny, emergency vet Kilkenny, Village Veterinary Hospital"
+  },
+  "brand": {
+    "name": "Village Veterinary Hospital",
+    "shortName": "Village Vets",
+    "tagline": "Caring for the animals of Kilkenny since 1983",
+    "logo": "images/client/logo.png",
+    "logoFull": "images/client/top2wide4.jpg",
     "phoneDisplay": "056-7762674",
     "phoneIntl": "+353 56 776 2674",
-    "whatsappNumber": "353567762674",
-    "email": "info@villagevet.ie"
+    "phoneTel": "+353567762674",
+    "whatsapp": "353567762674",
+    "email": "info@villagevet.ie",
+    "address": "Cashel House, Kells Rd, Cashel, Kilkenny, R95 PY72, Ireland",
+    "addressShort": "Kells Road, Kilkenny",
+    "facebook": "https://www.facebook.com/pages/Kilkenny/Village-Veterinary/129439567113911",
+    "rating": {
+      "score": "4.8",
+      "count": "390",
+      "source": "Google Maps reviews"
+    }
   },
-  "nav": {
-    "brand": "Village Veterinary Hospital",
-    "tagline": "Kilkenny",
-    "links": [
-      { "label": "Services", "href": "#services" },
-      { "label": "Appointments & Hours", "href": "#appointments" },
-      { "label": "Pet Travel & Passports", "href": "#travel" },
-      { "label": "Emergency 24/7", "href": "#emergency" },
-      { "label": "Location", "href": "#location" },
-      { "label": "FAQs", "href": "#faqs" }
-    ],
-    "ctaText": "Book Appointment",
-    "emergencyText": "24/7 Emergency: 056-7762674"
+  "nav": [
+    { "label": "Appointments", "href": "#appointments" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Pet Travel", "href": "#travel" },
+    { "label": "About", "href": "#about" },
+    { "label": "Location", "href": "#location" },
+    { "label": "FAQ", "href": "#faq" }
+  ],
+  "emergency": {
+    "label": "24/7 emergency care",
+    "text": "Outside opening hours, call the Kilkenny clinic and a member of our team will answer.",
+    "phoneDisplay": "056-7762674",
+    "phoneTel": "+353567762674"
   },
   "hero": {
-    "badge": "★ 4.8 / 5 Rating across 390 Google Reviews in Kilkenny",
-    "title": "Quality & Compassionate Care for Your Animals",
-    "subtitle": "Trusted veterinary hospital on Kells Road, Kilkenny. From routine health checks and EU pet passports to advanced diagnostics and 24/7 emergency support.",
-    "primaryCta": "Book Consultation via WhatsApp",
-    "secondaryCta": "Call Practice Now",
-    "emergencyNotice": "Urgent cases prioritized during opening hours. 24/7 emergency coverage available.",
-    "image": "images/client/hero.jpg"
+    "eyebrow": "Veterinary hospital in Kilkenny since 1983",
+    "title": "Calm, personal care for the animals you love",
+    "text": "From routine check-ups and vaccinations to surgery, dental care and travel paperwork, our team has looked after the pets of Kilkenny for more than forty years. Appointments are recommended so your pet is seen without a long wait.",
+    "primaryCta": { "label": "Request an appointment", "href": "#appointments" },
+    "secondaryCta": { "label": "Call the clinic", "href": "tel:+353567762674" },
+    "image": "images/client/vet and child.jpg",
+    "imageAlt": "A Village Veterinary Hospital vet examining a dog in the Kilkenny clinic",
+    "secondaryImage": "images/client/treatment.jpg",
+    "secondaryImageAlt": "A vet nurse checking a dog on the consulting table",
+    "note": "All animals are seen by appointment. Urgent cases are prioritised."
   },
-  "stats": [
-    { "value": "4.8 ★", "label": "Google Rating (390+ Reviews)" },
-    { "value": "24/7", "label": "Emergency Assistance" },
-    { "value": "EU", "label": "Authorised Pet Passport Issrer" },
-    { "value": "On-Site", "label": "Digital X-Ray & Dental Facility" }
+  "trust": [
+    { "value": "4.8", "label": "stars from 390 Google reviews", "icon": "star" },
+    { "value": "1983", "label": "caring for Kilkenny pets since", "icon": "shield" },
+    { "value": "24/7", "label": "out-of-hours emergency line", "icon": "clock" },
+    { "value": "2", "label": "practice centres in County Kilkenny", "icon": "pin" }
   ],
   "appointments": {
-    "title": "Consultation Hours & Appointment Windows",
-    "subtitle": "All animals are seen by appointment to ensure dedicated attention. Open surgery hours also available.",
-    "schedule": [
-      { "days": "Monday – Friday", "hours": "8:30 AM – 6:45 PM", "note": "Open Surgery (No appointment needed): 7:00 PM – 8:00 PM" },
-      { "days": "Saturday", "hours": "9:00 AM – 5:00 PM", "note": "Open Surgery: 12:00 PM – 1:00 PM" },
-      { "days": "Sunday", "hours": "Closed", "note": "24/7 Emergency Line Active: 056-7762674" }
-    ],
+    "eyebrow": "Appointments",
+    "title": "Choose a time that suits you and your pet",
+    "intro": "Phone us during opening hours to book, or send an appointment request below and we will confirm by phone or WhatsApp. If your pet needs urgent attention, please call first so we can prioritise you.",
+    "windowsTitle": "Daily appointment windows",
+    "windowsNote": "Monday to Friday. Saturday appointments run from 9:00am to 5:00pm. Please phone to confirm availability.",
     "windows": [
-      { "time": "Morning Window", "slot": "9:00 AM – 12:45 PM" },
-      { "time": "Afternoon Window", "slot": "2:00 PM – 4:45 PM" },
-      { "time": "Evening Window", "slot": "6:00 PM – 6:45 PM" }
+      { "label": "Morning", "time": "9:00am to 12:45pm", "detail": "Routine consultations, vaccinations and health checks." },
+      { "label": "Afternoon", "time": "2:00pm to 4:45pm", "detail": "Consultations, follow-ups and small procedures." },
+      { "label": "Evening", "time": "6:00pm to 6:45pm", "detail": "Late appointments for owners who work during the day." }
+    ],
+    "hours": [
+      { "day": "Monday to Friday", "time": "8:30am to 6:45pm" },
+      { "day": "Saturday", "time": "9:00am to 5:00pm" },
+      { "day": "Sunday", "time": "Closed, emergency line open" }
+    ],
+    "calloutTitle": "Urgent case?",
+    "calloutText": "Please phone us rather than using the form. We prioritise animals that need immediate veterinary attention and will guide you on what to do next.",
+    "form": {
+      "title": "Request an appointment",
+      "subtitle": "Send the details below and we will come back to you to confirm the exact time.",
+      "submitLabel": "Send request on WhatsApp",
+      "callLabel": "Or call 056-7762674",
+      "success": "Your request is ready in WhatsApp. Press send there and we will reply to confirm.",
+      "fields": {
+        "name": "Your name",
+        "phone": "Phone number",
+        "petName": "Pet's name",
+        "petType": "Type of pet",
+        "service": "What do you need help with?",
+        "date": "Preferred day",
+        "window": "Preferred appointment window",
+        "notes": "Anything we should know?",
+        "notesPlaceholder": "For example, symptoms, how long they have been going on, or if your pet is nervous.",
+        "consent": "I understand this is an appointment request, not a confirmed booking."
+      },
+      "petTypes": ["Dog", "Cat", "Rabbit", "Small mammal", "Bird", "Other"],
+      "services": [
+        "Routine consultation",
+        "Vaccination or health check",
+        "Dental care",
+        "Surgery or procedure",
+        "Microchipping",
+        "Pet travel or passport",
+        "Repeat prescription or follow-up",
+        "Something else"
+      ],
+      "windows": ["Morning (9:00am to 12:45pm)", "Afternoon (2:00pm to 4:45pm)", "Evening (6:00pm to 6:45pm)", "Any time that day"]
+    }
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Complete care under one roof",
+    "intro": "Our Kilkenny hospital is equipped for everyday care and for the procedures that need more than a quick visit.",
+    "items": [
+      {
+        "icon": "stethoscope",
+        "title": "Consultations and check-ups",
+        "text": "Routine examinations, vaccinations, health checks and follow-up visits, with time to answer your questions and explain the options clearly.",
+        "image": "images/client/treatment.jpg",
+        "imageAlt": "Vet nurse examining a dog at Village Veterinary Hospital"
+      },
+      {
+        "icon": "heart",
+        "title": "Pet health and preventive care",
+        "text": "Vaccination programmes for dogs, cats, rabbits and ferrets, parasite control, nutrition advice and care plans for every life stage.",
+        "image": "images/client/white_cat.jpg",
+        "imageAlt": "Calico cat photographed for Village Veterinary Hospital"
+      },
+      {
+        "icon": "passport",
+        "title": "Pet travel and EU passports",
+        "text": "We are authorised by the Department of Agriculture to issue EU Pet Passports and can guide you through microchipping, rabies vaccination and tapeworm treatment.",
+        "image": "images/client/passport.jpg",
+        "imageAlt": "EU Pet Passport issued in Ireland"
+      },
+      {
+        "icon": "scan",
+        "title": "Surgery and diagnostics",
+        "text": "Full X-ray facilities with automatic film processing, gaseous anaesthesia and monitoring by trained nurses for routine and non-routine procedures.",
+        "image": "images/client/xray.jpg",
+        "imageAlt": "X-rays showing fracture repair with pins and external fixation"
+      },
+      {
+        "icon": "tooth",
+        "title": "Dental care",
+        "text": "Ultrasonic descaling and polishing, extractions where needed, and dental care for rabbits and small mammals, carried out gently under appropriate anaesthesia.",
+        "image": "images/client/table.jpg",
+        "imageAlt": "Operating table and anaesthetic equipment at the clinic"
+      },
+      {
+        "icon": "chip",
+        "title": "Microchipping and identification",
+        "text": "Permanent identification for your pet, including litters of puppies for Kennel Club registration, with the details registered to you.",
+        "image": "images/client/microchip.jpg",
+        "imageAlt": "Pet microchip held between fingers"
+      }
     ]
   },
-  "services": [
-    {
-      "id": "consultations",
-      "title": "Routine Consultations & Health Checks",
-      "description": "Thorough physical exams, preventative health counseling, parasite control, and tailored care plans for dogs, cats, and small mammals.",
-      "image": "images/client/topbanner.jpg",
-      "features": ["Personalised veterinary attention", "Puppy & kitten wellness checks", "Senior pet health monitoring", "Nutritional & dietary guidance"]
-    },
-    {
-      "id": "emergency",
-      "title": "24/7 Out-of-Hours Emergency Care",
-      "description": "Immediate veterinary assistance when you need it most. Phones are always answered directly by our knowledgeable practice personnel.",
-      "image": "images/client/emergency.jpg",
-      "features": ["24/7 emergency hotline: 056-7762674", "Prioritised urgent care", "On-call experienced veterinary team", "Direct staff communication"]
-    },
-    {
-      "id": "diagnostics",
-      "title": "On-Site Digital X-Ray & Surgery",
-      "description": "Equipped with advanced digital radiography, automatic film processing, gaseous anaesthesia, and pulse oximetry monitoring.",
-      "image": "images/client/xray.jpg",
-      "features": ["Digital X-rays & BSAVA hip scoring", "Gaseous anaesthesia & nurse monitoring", "Comprehensive soft tissue & orthopaedic surgery", "Ultrasonic dental descaling & polishing"]
-    },
-    {
-      "id": "travel",
-      "title": "EU Pet Passports & Travel Guidance",
-      "description": "Authorised by the Department of Agriculture to issue EU Pet Passports directly. Guidance on rabies vaccination and tapeworm treatments.",
-      "image": "images/client/passport.jpg",
-      "features": ["EU Pet Passport issuance on-site", "Rabies vaccination & microchip validation", "Tapeworm treatment certification (24-120 hrs)", "Compliance counseling for international travel"]
-    },
-    {
-      "id": "microchipping",
-      "title": "Microchipping & Permanent ID",
-      "description": "Permanent microchip identification for dogs, cats, and litters. Ensures your pet is safely traceable back to you if lost.",
-      "image": "images/client/microchip.jpg",
-      "features": ["Quick & gentle implantation", "Kennel Club litter registration discounts", "National database registration", "Essential for EU travel compliance"]
-    },
-    {
-      "id": "dental",
-      "title": "Veterinary Dental Care",
-      "description": "Ultrasonic scaling and polishing to remove plaque and tartar, preventing gum disease, tooth loss, and secondary organ strain.",
-      "image": "images/client/cat.jpg",
-      "features": ["Ultrasonic descaling & polishing", "Tooth extractions under sedation/anaesthesia", "Rabbit & small mammal dental care", "Pain management & antibiotic support"]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "How do I book an appointment for my pet?",
-      "a": "You can call us directly at 056-7762674 or use our instant WhatsApp booking request button. We operate by appointment during daytime hours to ensure prompt and dedicated care for every patient."
-    },
-    {
-      "q": "What should I do in an emergency outside regular hours?",
-      "a": "Call 056-7762674 immediately. Our 24/7 emergency service is answered directly by Village Veterinary Hospital personnel who will advise you and prioritize urgent cases."
-    },
-    {
-      "q": "Do you offer open surgery hours where no appointment is needed?",
-      "a": "Yes! We hold open surgery hours Monday to Friday from 7:00 PM to 8:00 PM and Saturdays from 12:00 PM to 1:00 PM where appointments are not required."
-    },
-    {
-      "q": "Can Village Veterinary Hospital issue EU Pet Passports?",
-      "a": "Yes, we are officially authorised by the Department of Agriculture to issue EU Pet Passports directly to our clients for international travel, along with microchipping and rabies vaccinations."
-    },
-    {
-      "q": "Where is the practice located in Kilkenny?",
-      "a": "We are conveniently located at Cashel House, Kells Rd, Cashel, Kilkenny, R95 PY72 (halfway between Upper Patrick St and the Ring Road, just past McDonald's)."
-    }
-  ],
+  "travel": {
+    "eyebrow": "Travel with your pet",
+    "title": "Pet passports and travel paperwork, without the worry",
+    "text": "Travelling with a pet takes planning. Our team can check what your destination requires, prepare the paperwork and make sure your pet's microchip and vaccinations are in order before you go.",
+    "image": "images/client/passport.jpg",
+    "imageAlt": "EU Pet Passport for international travel",
+    "points": [
+      { "title": "EU Pet Passport", "text": "Village Veterinary is authorised by the Department of Agriculture to issue passports directly to clients." },
+      { "title": "Microchip first", "text": "Your pet must be microchipped before the rabies vaccination is recorded for travel." },
+      { "title": "Rabies vaccination", "text": "For travel from EU and qualifying countries, vaccination must be given at least 21 days before entry." },
+      { "title": "Return to Ireland", "text": "Dogs usually need tapeworm treatment by a vet between 24 and 120 hours before arrival back in Ireland." }
+    ],
+    "note": "Travel rules can change and differ by country. Please contact us well before your trip so we can confirm the current requirements for your route.",
+    "cta": { "label": "Ask about travel paperwork", "href": "#appointments" }
+  },
+  "about": {
+    "eyebrow": "About the practice",
+    "title": "A local hospital with a long memory for its patients",
+    "paragraphs": [
+      "Village Veterinary Hospital has been caring for the animals of Kilkenny since 1983. Generations of local families have brought their dogs, cats, rabbits and smaller pets through our doors on Kells Road.",
+      "Our phones are answered by the same staff who look after your pet, and we keep detailed clinical records so every visit builds on what we already know. Most surgery uses the same anaesthetic drugs used in human hospitals, with trained nurses monitoring every patient.",
+      "We also have a second practice at 15 Kilkenny Street in Castlecomer, so owners across the county can reach us more easily. If a case needs a specialist centre, we will say so and help with the referral."
+    ],
+    "image": "images/client/treatment.jpg",
+    "imageAlt": "A vet nurse examining a dog at Village Veterinary Hospital",
+    "image2": "images/client/white_cat.jpg",
+    "image2Alt": "Calico cat cared for at the Kilkenny practice",
+    "stats": [
+      { "value": "1983", "label": "Year the practice opened" },
+      { "value": "2006", "label": "Clinical records computerised" },
+      { "value": "2", "label": "Kilkenny and Castlecomer centres" }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Inside the hospital",
+    "title": "Real photos from our practice",
+    "intro": "These are photographs from our own clinic and website, not stock images.",
+    "items": [
+      { "src": "images/client/vet and child.jpg", "alt": "Vet examining a dog with a child watching", "caption": "A familiar face at the clinic" },
+      { "src": "images/client/treatment.jpg", "alt": "Vet nurse checking a dog on the table", "caption": "Careful hands, calm visits" },
+      { "src": "images/client/table.jpg", "alt": "Operating theatre and anaesthetic equipment", "caption": "Prepared for procedures" },
+      { "src": "images/client/white_cat.jpg", "alt": "Calico cat", "caption": "Cats are a big part of our day" },
+      { "src": "images/client/parrots.jpg", "alt": "Two African grey parrots", "caption": "Small pets and birds welcome" },
+      { "src": "images/client/xray.jpg", "alt": "X-ray of a repaired fracture", "caption": "On-site X-ray facilities" }
+    ]
+  },
   "location": {
-    "title": "Visit Our Practice in Kilkenny",
+    "eyebrow": "Find us",
+    "title": "Kells Road, Kilkenny",
     "address": "Cashel House, Kells Rd, Cashel, Kilkenny, R95 PY72, Ireland",
-    "directions": "Located on Kells Road, halfway between Upper Patrick Street and the Ring Road. Ample client parking available on site.",
-    "phone": "056-7762674",
-    "email": "info@villagevet.ie"
+    "directions": "We are on the Kells Road, halfway between Upper Patrick Street and the Ring Road. From Kilkenny city, take Patrick Street towards the Waterford Road and turn right after McDonald's.",
+    "phoneDisplay": "056-7762674",
+    "phoneIntl": "+353 56 776 2674",
+    "email": "info@villagevet.ie",
+    "mapEmbed": "https://www.google.com/maps?q=Village+Veterinary+Hospital,+Kells+Road,+Kilkenny,+R95+PY72,+Ireland&output=embed",
+    "mapLink": "https://www.google.com/maps/search/?api=1&query=Village+Veterinary+Hospital+Kells+Road+Kilkenny",
+    "hoursTitle": "Opening hours",
+    "hours": [
+      { "day": "Monday to Friday", "time": "8:30am to 6:45pm" },
+      { "day": "Saturday", "time": "9:00am to 5:00pm" },
+      { "day": "Sunday", "time": "Closed" }
+    ],
+    "emergencyTitle": "Out of hours",
+    "emergencyText": "An emergency service is provided 24/7 from the Kilkenny clinic. Call 056-7762674 and the phone will be answered by Village Veterinary personnel.",
+    "secondPracticeTitle": "Castlecomer practice",
+    "secondPractice": "15 Kilkenny Street, Castlecomer, Co. Kilkenny",
+    "secondPracticePhone": "(056) 440 0000"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Answers for pet owners",
+    "intro": "If your question is not here, please phone the clinic and we will be glad to help.",
+    "items": [
+      {
+        "q": "How do I book an appointment?",
+        "a": "Phone 056-7762674 during opening hours, or send a request through the form on this page. We will confirm the exact time with you by phone or WhatsApp. All animals are seen by appointment."
+      },
+      {
+        "q": "What are the appointment windows?",
+        "a": "Appointments run from 9:00am to 12:45pm, 2:00pm to 4:45pm and 6:00pm to 6:45pm, Monday to Friday. Saturday appointments are available from 9:00am to 5:00pm. Please phone to check availability."
+      },
+      {
+        "q": "What should I do if my pet needs urgent care?",
+        "a": "Call us straight away on 056-7762674 rather than waiting for a form reply. We prioritise urgent cases and will tell you whether to come in immediately or whether another course of action is safer for your pet."
+      },
+      {
+        "q": "Do you provide out-of-hours emergency care?",
+        "a": "Yes. Outside opening hours an emergency service is provided 24/7 from the Kilkenny clinic. The phone is answered by Village Veterinary personnel, so you will speak to someone who can help."
+      },
+      {
+        "q": "Can you help with pet travel and EU pet passports?",
+        "a": "Yes. We are authorised by the Department of Agriculture to issue EU Pet Passports. Your pet needs to be microchipped and vaccinated against rabies, and some countries require a blood test or tapeworm treatment. Contact us well before you travel so we can check the current rules for your route."
+      },
+      {
+        "q": "Where are you located and is there parking?",
+        "a": "Our Kilkenny hospital is at Cashel House, Kells Road, Kilkenny, R95 PY72, halfway between Upper Patrick Street and the Ring Road. There is parking at the practice. We also have a second centre at 15 Kilkenny Street, Castlecomer."
+      },
+      {
+        "q": "Which animals do you treat?",
+        "a": "We care for dogs, cats, rabbits, small mammals and birds, with dental and surgical experience across a wide range of species. If you are unsure whether we can help, please phone and ask."
+      }
+    ]
+  },
+  "footer": {
+    "about": "Village Veterinary Hospital has cared for the animals of Kilkenny since 1983. Appointments are recommended, and urgent cases are always prioritised.",
+    "linksTitle": "Explore",
+    "contactTitle": "Contact",
+    "hoursTitle": "Opening hours",
+    "legal": "Village Veterinary Hospital, Cashel House, Kells Rd, Cashel, Kilkenny, R95 PY72.",
+    "credit": "Website preview prepared for Village Veterinary Hospital."
   }
 }
